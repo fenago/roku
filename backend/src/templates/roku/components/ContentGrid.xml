@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="ContentGrid" extends="Group">
+  <script type="text/brightscript" uri="pkg:/components/ContentGrid.brs" />
+
+  <interface>
+    <field id="content" type="node" onChange="onContentChange" />
+    <field id="itemSelected" type="integer" alwaysNotify="true" />
+  </interface>
+
+  <children>
+    <!-- Row List for browsing categories and content -->
+    <RowList
+      id="rowList"
+      translation="[80, 150]"
+      itemComponentName="StandardPosterInGridView"
+      numRows="3"
+      itemSize="[400, 300]"
+      itemSpacing="[20, 20]"
+      rowItemSize="[400, 300]"
+      rowItemSpacing="[[20, 20]]"
+      showRowCounter="[true]"
+      showRowLabel="[true]" />
+  </children>
+</component>

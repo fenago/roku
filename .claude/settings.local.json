@@ -1,0 +1,35 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(unzip:*)",
+      "mcp__mcp-server-firecrawl__firecrawl_search",
+      "WebFetch(domain:www.instanttvchannel.com)",
+      "WebFetch(domain:www.tvstartup.com)",
+      "Bash(mkdir:*)",
+      "Bash(npm init:*)",
+      "Bash(npm create:*)",
+      "Bash(npm install)",
+      "mcp__supabase-mcp-server__list_organizations",
+      "mcp__supabase-mcp-server__list_projects",
+      "mcp__supabase-mcp-server__restore_project",
+      "mcp__supabase-mcp-server__get_project",
+      "mcp__supabase-mcp-server__get_project_url",
+      "mcp__supabase-mcp-server__get_publishable_keys",
+      "Bash(npm run dev:*)",
+      "mcp__supabase-mcp-server__execute_sql",
+      "Bash(curl:*)",
+      "mcp__mcp-playwright__playwright_navigate",
+      "Bash(npx playwright:*)",
+      "mcp__puppeteer__puppeteer_navigate",
+      "mcp__puppeteer__puppeteer_screenshot",
+      "mcp__puppeteer__puppeteer_evaluate",
+      "Bash(node create-placeholders.js:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<component name="DetailsScreen" extends="Group">
+  <script type="text/brightscript" uri="pkg:/components/DetailsScreen.brs" />
+
+  <interface>
+    <field id="content" type="node" onChange="onContentSet" />
+    <field id="playPressed" type="boolean" alwaysNotify="true" />
+  </interface>
+
+  <children>
+    <!-- Background -->
+    <Rectangle
+      id="background"
+      width="1920"
+      height="1080"
+      color="0x000000FF"
+      opacity="0.9" />
+
+    <!-- Poster Image -->
+    <Poster
+      id="poster"
+      translation="[100, 150]"
+      width="600"
+      height="400"
+      loadDisplayMode="scaleToFit" />
+
+    <!-- Title -->
+    <Label
+      id="title"
+      translation="[750, 150]"
+      width="1000"
+      height="80"
+      font="font:LargeBoldSystemFont"
+      color="0xFFFFFFFF"
+      wrap="true" />
+
+    <!-- Description -->
+    <Label
+      id="description"
+      translation="[750, 250]"
+      width="1000"
+      height="300"
+      font="font:MediumSystemFont"
+      color="0xCCCCCCFF"
+      wrap="true" />
+
+    <!-- Play Button Label -->
+    <Label
+      id="playButton"
+      translation="[750, 600]"
+      width="200"
+      height="60"
+      text="▶ Play"
+      font="font:LargeBoldSystemFont"
+      color="0xFFFFFFFF"
+      horizAlign="center"
+      vertAlign="center" />
+
+    <!-- Play Button Background -->
+    <Rectangle
+      id="playButtonBg"
+      translation="[750, 600]"
+      width="200"
+      height="60"
+      color="0xFF0000FF" />
+
+    <!-- Duration -->
+    <Label
+      id="duration"
+      translation="[750, 680]"
+      width="200"
+      height="40"
+      font="font:SmallSystemFont"
+      color="0xCCCCCCFF" />
+  </children>
+</component>

@@ -1,0 +1,229 @@
+{
+  "providerName": "YOUR CHANNEL NAME",
+  "lastUpdated": "2018-05-19T12:21:37+00:00",
+  "language": "en-US",
+"shortFormVideos": [
+
+{
+  "id": "10010",
+  "title": "Video Ten Title",
+  "shortDescription": "This is where your Description for Video Ten goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-TEN-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-TEN.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+  {
+  "id": "10009",
+  "title": "Video Nine Title",
+  "shortDescription": "This is where your Description for Video Nine goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-NINE-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-NINE.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+    {
+  "id": "10008",
+  "title": "Video Eight Title",
+  "shortDescription": "This is where your Description for Video Eight goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-EIGHT-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-EIGHT.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+      {
+  "id": "10007",
+  "title": "Video Seven Title",
+  "shortDescription": "This is where your Description for Video Seven goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-SEVEN-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-SEVEN.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+        {
+  "id": "10006",
+  "title": "Video Six Title",
+  "shortDescription": "This is where your Description for Video Six goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-SIX-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-SIX.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+          {
+  "id": "10005",
+  "title": "Video Five Title",
+  "shortDescription": "This is where your Description for Video Five goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-FIVE-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-FIVE.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+          {
+  "id": "10004",
+  "title": "Video Four Title",
+  "shortDescription": "This is where your Description for Video Four goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-FOUR-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-FOUR.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+          {
+  "id": "10003",
+  "title": "Video Three Title",
+  "shortDescription": "This is where your Description for Video Three goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-THREE-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-THREE.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+          {
+  "id": "10002",
+  "title": "Video Two Title",
+  "shortDescription": "This is where your Description for Video Two goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-TWO-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-TWO.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+},
+
+          {
+  "id": "10001",
+  "title": "Video One Title",
+  "shortDescription": "This is where your Description for Video One goes.",
+  "thumbnail": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-ONE-THUMBNAIL.jpg",
+  "genres": ["news", "special"],
+  "releaseDate": "2018-05-20",
+  "content": {
+    "dateAdded": "2018-05-20T14:14:54.431Z",
+    "captions": [],
+    "duration": 123,
+    "videos": [{
+      "url": "https://s3.amazonaws.com/YOUR-BUCKET-NAME/VIDEO-ONE.mp4",
+      "quality": "HD",
+      "videoType": "MP4"
+    }]
+  }
+}
+
+],
+ "playlists": [{
+   "name": "CONTROL",
+   "itemIds": ["99999", "99998", "99997", "99996", "99995"]
+   },{
+     "name": "PLAYLIST ONE",
+     "itemIds": ["10011", "10010", "10009", "10008", "10007", "10006"]
+     }, {
+     "name": "PLAYLIST TWO",
+     "itemIds": ["10005", "10004", "100003", "10002", "10001"]
+   },
+              {
+     "name": "PLAYLIST THREE",
+     "itemIds": ["10015", "10014", "10013", "10012", "10011"]
+   }],
+ "categories": [{
+   "name": "CONTROL",
+   "playlistName": "CONTROL",
+   "order": "manual"
+   },{
+     "name": "CATEGORY ONE",
+     "playlistName": "PLAYLIST ONE",
+     "order": "manual"
+     },{
+     "name": "CATEGORY TWO",
+     "playlistName": "PLAYLIST TWO",
+     "order": "manual"
+     }, {
+     "name": "CATEGORY THREE",
+  		"playlistName": "PLAYLIST THREE",
+  		"order": "manual"
+     }]
+}
